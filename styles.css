@@ -546,6 +546,17 @@ body { position: relative; overflow-x: hidden; }
 .intro > * { pointer-events: auto; }
 .profile h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
 .intro p { text-shadow: 0 2px 9px #14161a, 0 0 24px #14161a; }
+.intro .research-highlight {
+  margin-top: 18px;
+  padding: 10px 14px;
+  border-left: 2px solid #8ab4f8;
+  background: linear-gradient(90deg, #14253bdd, #0b1423bb);
+  border-radius: 0 6px 6px 0;
+  color: #b8d4ef;
+  font-size: 0.94rem;
+  line-height: 1.7;
+  text-shadow: none;
+}
 .globe-scene {
   position: absolute;
   width: 700px;
@@ -586,7 +597,7 @@ body { position: relative; overflow-x: hidden; }
 .globe-tooltip span, .globe-tooltip strong, .globe-tooltip a { display: block; }
 .globe-tooltip span { color: var(--muted); }
 .globe-tooltip a { margin-top: 8px; }
-.globe-controls { position: absolute; left: 23%; top: 340px; display: grid; gap: 8px; justify-items: start; z-index: 3; }
+.globe-controls { position: absolute; left: 42%; top: 340px; display: grid; gap: 8px; justify-items: start; z-index: 3; }
 .globe-controls > span { font-size: 10px; letter-spacing: 2px; color: #8ca6be; }
 .globe-controls small { font-size: 11px; color: var(--muted); }
 .globe-reset { border: 1px solid #8ab4f84d; background: #182334dc; color: #c2dcff; border-radius: 20px; padding: 7px 14px; cursor: pointer; }
